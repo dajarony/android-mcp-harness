@@ -76,9 +76,15 @@ class UiActionExecutor:
         """Read an owned flow snapshot without allowing a driver call to freeze MCP."""
 
         async with self._flows.use(session_id) as driver:
-            return await self.before_ceiling(
-                asyncio.to_thread(lambda: str(driver.page_source))
-            )
+            try:
+                return await self.before_ceiling(
+                    asyncio.to_thread(lambda: str(driver.page_source))
+                )
+            except TimeoutError as exc:
+                # Typed inside the lease on purpose: the flow voids a lease only
+                # on OPERATION_TIMEOUT, so a raw TimeoutError here used to reach
+                # the client as INTERNAL_ERROR and leave a hung driver leased.
+                raise self._timeout_error() from exc
 
     async def before_ceiling(self, work: Awaitable[Any]) -> Any:
         """Stop waiting when a driver call no longer answers.
@@ -108,13 +114,7 @@ class UiActionExecutor:
             )
             return data, self._artifact_reference(screenshot)
         except TimeoutError as exc:
-            raise HarnessError(
-                McpErrorCode.OPERATION_TIMEOUT,
-                "The Android UI action did not finish within "
-                f"{self._config.action_timeout_seconds} s and was abandoned so the "
-                "emulator stays usable. Raise ANDROID_MCP_ACTION_TIMEOUT if the "
-                "device is simply slow.",
-            ) from exc
+            raise self._timeout_error() from exc
         except HarnessError as exc:
             raise await self._with_failure_evidence(exc, driver, evidence_label) from exc
         except Exception as exc:
@@ -123,6 +123,17 @@ class UiActionExecutor:
                 "The Android UI action failed unexpectedly; inspect local evidence and logs.",
             )
             raise await self._with_failure_evidence(error, driver, evidence_label) from exc
+
+    def _timeout_error(self) -> HarnessError:
+        """Describe a driver call abandoned at the ceiling, the same way everywhere."""
+
+        return HarnessError(
+            McpErrorCode.OPERATION_TIMEOUT,
+            "The Android UI action did not finish within "
+            f"{self._config.action_timeout_seconds} s and was abandoned so the "
+            "emulator stays usable. Raise ANDROID_MCP_ACTION_TIMEOUT if the "
+            "device is simply slow.",
+        )
 
     async def _with_failure_evidence(
         self,

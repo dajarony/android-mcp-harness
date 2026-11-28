@@ -67,3 +67,33 @@ class DocumentedSurfaceTests(unittest.TestCase):
         """Guards the guard: an empty match would make the comparison vacuous."""
 
         self.assertTrue(advertised_directions())
+
+
+LICENSE = README.parent / "LICENSE"
+
+
+def advertised_error_codes() -> set[str]:
+    """Read the codes the README's response contract promises a client."""
+
+    text = README.read_text(encoding="utf-8")
+    start = text.index("un código tipado de esta lista")
+    paragraph = text[start : text.index("\n\n", start)]
+    return set(re.findall(r"`([A-Z_]+)`", paragraph))
+
+
+class DocumentedErrorsAndLicenceTests(unittest.TestCase):
+    """The same drift, twice more: INVALID_UI_SESSION was missing from the
+    list, and the README said MIT while LICENSE has always been ISC."""
+
+    def test_the_readme_lists_exactly_the_declared_error_codes(self) -> None:
+        from contratos.mcp import McpErrorCode
+
+        self.assertEqual(advertised_error_codes(), {code.value for code in McpErrorCode})
+
+    def test_the_readme_names_the_licence_the_licence_file_grants(self) -> None:
+        granted = LICENSE.read_text(encoding="utf-8").split()[0]
+        text = README.read_text(encoding="utf-8")
+        section = text[text.index("## Licencia") :]
+        self.assertIn(granted, section)
+        for other in {"MIT", "ISC", "Apache", "GPL", "BSD"} - {granted}:
+            self.assertNotIn(other, section)

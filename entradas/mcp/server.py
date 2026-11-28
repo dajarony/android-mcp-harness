@@ -26,6 +26,31 @@ from logica.evidencias.capturas import read_artifact_bytes
 from logica.servicios.mcp_server.controller import AndroidMcpController
 
 
+_MAX_SECONDS = 3600
+
+
+def seconds_from_env(name: str, default: int) -> int:
+    """Read one timeout from the environment, refusing values that would break it.
+
+    A bare int() let "abc" crash the server on import with a traceback that
+    named no variable, and let 0 or a negative number make every call time out
+    at once. The message says which variable and what it accepts.
+    """
+
+    raw = os.getenv(name)
+    if raw is None or raw.strip() == "":
+        return default
+    try:
+        value = int(raw.strip())
+    except ValueError:
+        value = 0
+    if not 1 <= value <= _MAX_SECONDS:
+        raise SystemExit(
+            f"{name} must be a whole number of seconds from 1 to {_MAX_SECONDS}; got {raw!r}."
+        )
+    return value
+
+
 def build_server(controller: AndroidMcpController | None = None) -> MCPServer:
     """Create the local stdio MCP server with only its approved tools."""
 
@@ -33,18 +58,14 @@ def build_server(controller: AndroidMcpController | None = None) -> MCPServer:
         SettingsDemoConfig(
             appium_url=os.getenv("APPIUM_URL", "http://127.0.0.1:4723"),
             udid=os.getenv("ANDROID_UDID", "emulator-5554"),
-            connect_timeout_seconds=int(os.getenv("ANDROID_MCP_CONNECT_TIMEOUT", "120")),
-            flow_idle_timeout_seconds=int(
-                os.getenv("ANDROID_MCP_FLOW_IDLE_TIMEOUT", "60")
-            ),
-            action_timeout_seconds=int(
-                os.getenv("ANDROID_MCP_ACTION_TIMEOUT", "90")
-            ),
+            connect_timeout_seconds=seconds_from_env("ANDROID_MCP_CONNECT_TIMEOUT", 120),
+            flow_idle_timeout_seconds=seconds_from_env("ANDROID_MCP_FLOW_IDLE_TIMEOUT", 60),
+            action_timeout_seconds=seconds_from_env("ANDROID_MCP_ACTION_TIMEOUT", 90),
         )
     )
     server = MCPServer(
         name="Android Emulator Harness",
-        version="0.8.0",
+        version="0.8.1",
         instructions=(
             "Controls only the configured disposable Android emulator. "
             "Use semantic UI tools and inspect returned evidence."

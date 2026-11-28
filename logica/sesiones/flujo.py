@@ -172,5 +172,9 @@ class UiFlowSessions:
             await asyncio.wait_for(
                 asyncio.to_thread(close_driver, driver), self._close_timeout_seconds
             )
-        except TimeoutError:
+        except Exception:
+            # The slot is already free. A driver that refuses to quit, most
+            # often because Appium ended the session itself, changes nothing
+            # for the caller: reporting INTERNAL_ERROR for a close that did
+            # release the emulator would be a false alarm.
             pass

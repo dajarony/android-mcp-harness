@@ -62,7 +62,7 @@ jobs:
         run: |
           # session_discovery lets the campaign prove no Appium session is left
           # behind. It stays off outside CI: it is an insecure feature.
-          ./node_modules/.bin/appium --allow-insecure='*:session_discovery' --log appium.log &
+          ./node_modules/.bin/appium --address 127.0.0.1 --allow-insecure='*:session_discovery' --log appium.log &
           npx wait-on -t 60000 http://127.0.0.1:4723/status
 
       - name: Run the campaign on a disposable AVD
