@@ -237,3 +237,7 @@ specifications:
     file: scripts/animacion_readme.py
     status: generated
     purpose: "Genera docs/media/arnes-en-accion.svg; tests/test_readme_animation.py exige que coincidan"
+  - name: README title
+    file: scripts/titulo_readme.py
+    status: generated
+    purpose: "Genera docs/media/titulo.svg (letras de bloque 3D); tests/test_readme_title.py exige que coincidan"
