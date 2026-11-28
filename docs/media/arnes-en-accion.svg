@@ -130,8 +130,7 @@
 <circle cx="420" cy="230" r="330" fill="url(#halo-1)"/>
 <circle cx="1040" cy="300" r="260" fill="url(#halo-2)"/>
 <rect x=".75" y=".75" width="1198.5" height="598.5" rx="19.5" fill="none" stroke="#ffffff14"/>
-<text x="1176" y="46" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="800" fill="url(#degradado-titulo)" text-anchor="end">android-mcp-harness</text>
-<text x="1176" y="68" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="end">una llamada MCP, de principio a fin</text>
+<text x="1176" y="62" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="url(#degradado-titulo)" text-anchor="end">una llamada MCP, de principio a fin</text>
 <rect x="20" y="150" width="180" height="110" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
 <g transform="translate(110 178)"><path d="M0 -11 C1.5 -3 3 -1.5 11 0 C3 1.5 1.5 3 0 11 C-1.5 3 -3 1.5 -11 0 C-3 -1.5 -1.5 -3 0 -11Z" fill="#2dd4bf" filter="url(#brillo)"/></g>
 <text x="110" y="214" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e5e7eb" text-anchor="middle">Cliente MCP</text>
