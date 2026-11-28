@@ -1,6 +1,8 @@
 """Regressions for the setup diagnosis and for finding adb off Windows."""
 
+import json
 import unittest
+from pathlib import Path
 from unittest.mock import patch
 
 from contratos.demo_settings import SettingsDemoConfig
@@ -57,6 +59,27 @@ class DiagnosisTests(unittest.TestCase):
 
         self.assertTrue(emulator.blocks_campaign)
         self.assertIn("never drives a physical device", emulator.remedy)
+
+    def test_appium_remedy_uses_the_loopback_startup_script(self) -> None:
+        """Setup advice must preserve the server's local-only boundary."""
+
+        with patch("logica.diagnostico.entorno.shutil.which", return_value=None), patch(
+            "logica.diagnostico.entorno.resolve_adb_path",
+            side_effect=HarnessError(McpErrorCode.EMULATOR_UNAVAILABLE, "no adb"),
+        ), patch(
+            "logica.diagnostico.entorno.read_appium_status",
+            side_effect=HarnessError(McpErrorCode.APPIUM_UNAVAILABLE, "no appium"),
+        ), patch(
+            "logica.diagnostico.entorno.assert_emulator_connected",
+            side_effect=HarnessError(McpErrorCode.EMULATOR_UNAVAILABLE, "offline"),
+        ):
+            report = render_diagnosis(inspect_environment(CONFIG))
+
+        self.assertIn("npm run appium", report)
+        package = json.loads(
+            (Path(__file__).resolve().parents[1] / "package.json").read_text(encoding="utf-8")
+        )
+        self.assertRegex(package["scripts"]["appium"], r"--address\s+127\.0\.0\.1(?:\s|$)")
 
     def test_an_optional_piece_never_blocks(self) -> None:
         target = next(c for c in inspect_environment(CONFIG) if c.name == "Target app")

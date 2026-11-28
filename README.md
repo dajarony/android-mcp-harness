@@ -11,7 +11,7 @@
   <a href="https://github.com/dajarony/android-mcp-harness/actions/workflows/eca.yml"><img alt="ECA" src="https://github.com/dajarony/android-mcp-harness/actions/workflows/eca.yml/badge.svg"></a>
   <img alt="Python" src="https://img.shields.io/badge/Python-3.13-3776AB?logo=python&logoColor=white">
   <img alt="MCP" src="https://img.shields.io/badge/MCP-stdio%20local-5A45FF">
-  <img alt="Appium" src="https://img.shields.io/badge/Appium-3.6-662D91?logo=appium&logoColor=white">
+  <img alt="Appium" src="https://img.shields.io/badge/Appium-3.9-662D91?logo=appium&logoColor=white">
   <img alt="Android" src="https://img.shields.io/badge/Android-16%20(API%2036)-3DDC84?logo=android&logoColor=white">
   <img alt="Sin red" src="https://img.shields.io/badge/red-0%20puertos%20abiertos-16A34A">
 </p>

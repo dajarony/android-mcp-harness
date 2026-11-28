@@ -157,7 +157,7 @@ def _appium(config: SettingsDemoConfig) -> Check:
             CheckState.MISSING,
             exc.message,
             f"Start Appium so it answers at {config.appium_url}: "
-            "npm install && ./node_modules/.bin/appium",
+            "npm install && npm run appium",
         )
     return Check("Appium", CheckState.OK, f"version {status['appium_version']}")
 

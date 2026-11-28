@@ -2,6 +2,14 @@
 
 Este archivo resume cambios técnicos relevantes del proyecto. Los detalles internos del proceso de desarrollo no forman parte de la documentación pública.
 
+## Sin publicar — 2026-11-28
+
+- Actualiza Appium a 3.9.1 y UiAutomator2 a 8.7.3, manteniendo sus versiones mayores, y renueva el lockfile para retirar los avisos críticos y altos de sus dependencias.
+- Doctor recomienda `npm run appium`, cuyo script limita la escucha a `127.0.0.1`, en vez de arrancar Appium con su dirección predeterminada.
+- Una regresión comprueba que el remedio publicado por Doctor utiliza el script de arranque y que este conserva la escucha local.
+- CI comprueba el lockfile con `npm audit --audit-level=high` para bloquear nuevos avisos altos o críticos.
+- Queda pendiente el aviso moderado GHSA-g3hv-75wg-m249 de `minimatch`, propagado por 13 paquetes del árbol. No se fuerza un cambio mayor ni el retroceso a Appium 2 que propone npm; requiere revisar una actualización compatible de la pila.
+
 ## 0.8.1 — 2026-11-28
 
 - `ui.get_tree` con `session_id` respeta el techo de tiempo: devuelve `OPERATION_TIMEOUT` y anula el arriendo en vez de `INTERNAL_ERROR` con el driver colgado aún arrendado.
