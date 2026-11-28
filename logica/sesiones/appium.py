@@ -72,8 +72,17 @@ def _base_options(config: SettingsDemoConfig) -> UiAutomator2Options:
     options.device_name = "Android Emulator"
     options.udid = config.udid
     options.no_reset = True
-    options.new_command_timeout = 60
+    # Appium ends a session on its own after this many idle seconds. It must
+    # outlive the harness lease, or a raised ANDROID_MCP_FLOW_IDLE_TIMEOUT would
+    # leave the harness holding a session Appium has already deleted.
+    options.new_command_timeout = appium_idle_seconds(config)
     return options
+
+
+def appium_idle_seconds(config: SettingsDemoConfig) -> int:
+    """Give Appium a longer idle budget than the harness so the harness expires first."""
+
+    return max(60, config.flow_idle_timeout_seconds + config.action_timeout_seconds)
 
 
 def _connect(config: SettingsDemoConfig, options: UiAutomator2Options) -> Any:

@@ -27,11 +27,32 @@ Este arnés hace lo contrario. **Cada capacidad se declara antes de existir**, e
 modelo nunca envía coordenadas, y toda acción que cambia algo deja una prueba en
 disco.
 
+<p align="center">
+  <img src="docs/media/arnes-en-accion.svg" width="100%"
+       alt="Animación: un cliente MCP observa la pantalla por ADB de solo lectura; pulsa «Calendar» por semántica pasando por contratos, guardias, bloqueo, ejecutor, Appium, UiAutomator2 y ADB, y deja una captura como evidencia; otro cliente recibe EMULATOR_BUSY; unas coordenadas mueren en el contrato con INVALID_SELECTOR.">
+</p>
+
+Una llamada de principio a fin, en tres actos de 18 s:
+
+1. **Observar.** `ui.get_tree` atraviesa contrato, guardias y bloqueo, y lee la
+   pantalla por ADB de solo lectura, sin abrir sesión de Appium. Vuelve un
+   resumen con selectores listos para usar.
+2. **Actuar.** `ui.tap` recorre la cadena completa: el bloqueo se cierra, el
+   ejecutor arranca su techo de tiempo, Appium y UiAutomator2 pulsan por
+   semántica y la captura queda en `artifacts/`. Mientras, otro cliente recibe
+   `EMULATOR_BUSY` al instante.
+3. **Rechazar.** Unas coordenadas no son un selector: el contrato las devuelve
+   con `INVALID_SELECTOR` y nada llega al teléfono.
+
 ```text
 Cliente MCP  →  stdio  →  Arnés  →  Appium  →  UiAutomator2  →  ADB  →  Emulador Android
                           ▲
                           └── contrato · guardias · bloqueo único · evidencia
 ```
+
+La animación es un SVG con CSS, sin scripts, generado por
+`python scripts/animacion_readme.py`. Un test comprueba que el fichero
+publicado coincide con el generador.
 
 ---
 
@@ -190,7 +211,11 @@ Un arnés serio se define por lo que **no** expone:
 
 - ❌ **No hay `adb shell` arbitrario.** Cada comando ADB está escrito a mano en
   el código. La lista es cerrada.
-- ❌ **No abre puertos.** El transporte es stdio. Cero red.
+- ❌ **No abre puertos.** El transporte es stdio, y la única conexión que el
+  arnés hace es a Appium en loopback: el guardia rechaza cualquier otra URL.
+  Appium sí escucha, y por defecto en todas las interfaces (`0.0.0.0`): por eso
+  la puesta en marcha lo arranca con `--address 127.0.0.1`. Sin esa opción,
+  cualquiera en tu red podría manejar el emulador sin pasar por el arnés.
 - ❌ **No acepta coordenadas.** Ni del modelo, ni del cliente, ni por accidente.
 - ❌ **No usa el intérprete de comandos del sistema.** Todo va por `subprocess`
   con lista de argumentos: `;`, `&&`, `../..` y `--flags` mueren en la validación.
@@ -224,7 +249,7 @@ En fallo: `ok: false`, `data: {}`, y `error` con un código tipado de esta lista
 `UI_ELEMENT_NOT_FOUND`, `UI_TREE_UNAVAILABLE`, `INVALID_SELECTOR`,
 `INVALID_TEXT`, `INVALID_PACKAGE`, `INVALID_SCROLL_DIRECTION`, `APP_NOT_FOUND`,
 `SETTINGS_FOREGROUND_FAILED`, `OPERATION_TIMEOUT`, `EVIDENCE_WRITE_FAILED`,
-`INTERNAL_ERROR`.
+`INVALID_UI_SESSION`, `INTERNAL_ERROR`.
 
 Cada `operation_id` es único e irrepetible: sirve para correlacionar lo que pidió
 el modelo con el PNG que quedó en disco.
@@ -336,7 +361,7 @@ npm install
 $env:JAVA_HOME   = 'C:\Program Files\Eclipse Adoptium\jdk-17'
 $env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 $env:Path = "$env:JAVA_HOME\bin;$env:ANDROID_HOME\platform-tools;$env:Path"
-.\node_modules\.bin\appium.cmd
+.\node_modules\.bin\appium.cmd --address 127.0.0.1
 
 # 4. Demostración de humo
 .\.venv\Scripts\python main.py
@@ -446,12 +471,21 @@ Un proyecto que esconde dónde no llega no es serio. Esto es lo que hay:
   `ANDROID_MCP_FLOW_IDLE_TIMEOUT`) y se puede liberar antes con
   `ui.session.close`. Sin ese identificador, cada acción conserva el cierre
   inmediato de sesión original.
-- ✅ **Una llamada colgada no puede bloquear a todos.** Pasados 90 s
-  (`ANDROID_MCP_ACTION_TIMEOUT`) el arnés deja de esperar, devuelve
-  `OPERATION_TIMEOUT`, anula el arriendo del flujo y suelta el emulador. Es un
-  techo de seguridad, no el presupuesto declarado de ≤30 s. El hilo abandonado
-  sigue corriendo hasta terminar solo: un hilo no se puede matar, y se dice en
-  vez de fingir lo contrario.
+- ✅ **Una llamada colgada no puede bloquear a todos.** Cuando una llamada al
+  driver pasa de 90 s (`ANDROID_MCP_ACTION_TIMEOUT`) el arnés deja de esperar,
+  devuelve `OPERATION_TIMEOUT`, anula el arriendo del flujo y suelta el
+  emulador. Vale también para leer la pantalla de un flujo con `ui.get_tree`.
+  El techo es **por llamada**, no por herramienta: una acción sin `session_id`
+  encadena hasta cinco (abrir sesión, actuar, leer el paquete, capturar,
+  cerrar), así que en el peor caso retiene el emulador varios minutos antes de
+  soltarlo. Es un techo de seguridad, no el presupuesto declarado de ≤30 s. El
+  hilo abandonado sigue corriendo hasta terminar solo: un hilo no se puede
+  matar, y se dice en vez de fingir lo contrario.
+- ✅ **Appium nunca sobrevive al arriendo por error.** Su tiempo de inactividad
+  propio se calcula a partir de `ANDROID_MCP_FLOW_IDLE_TIMEOUT`, así que el
+  arnés caduca siempre antes. Los tres tiempos se validan al arrancar: un valor
+  que no sea un número entero de 1 a 3600 segundos detiene el servidor con un
+  mensaje que nombra la variable.
 - 🚫 **No integra agentes todavía.** Auralis, Trinidad y Glas serán *clientes*
   de esta frontera — nunca una ampliación de su autoridad.
 
@@ -476,4 +510,4 @@ Un proyecto que esconde dónde no llega no es serio. Esto es lo que hay:
 
 ## Licencia
 
-MIT.
+ISC. Ver [`LICENSE`](LICENSE).
