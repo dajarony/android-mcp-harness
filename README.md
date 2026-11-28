@@ -46,12 +46,6 @@ Una llamada de principio a fin, en tres actos de 18 s:
 3. **Rechazar.** Unas coordenadas no son un selector: el contrato las devuelve
    con `INVALID_SELECTOR` y nada llega al teléfono.
 
-```text
-Cliente MCP  →  stdio  →  Arnés  →  Appium  →  UiAutomator2  →  ADB  →  Emulador Android
-                          ▲
-                          └── contrato · guardias · bloqueo único · evidencia
-```
-
 La animación es un SVG con CSS, sin scripts, generado por
 `python scripts/animacion_readme.py`. Un test comprueba que el fichero
 publicado coincide con el generador.

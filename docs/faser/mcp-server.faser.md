@@ -1,7 +1,7 @@
 ===============================================================
 Componente: Android Emulator MCP Server
 Tipo: Service / MCP Gateway
-Version: 0.8.0
+Version: 0.8.1
 Estado: Implementado y verificado en emulador local
 ===============================================================
 
