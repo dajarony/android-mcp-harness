@@ -1,4 +1,6 @@
-<h1 align="center">Android MCP Harness</h1>
+<p align="center">
+  <img src="docs/media/titulo.svg" alt="Android MCP Harness" width="100%">
+</p>
 
 <p align="center">
   <strong>Un modelo de lenguaje que usa un Android de verdad — sin tocar un solo píxel a ciegas.</strong>
