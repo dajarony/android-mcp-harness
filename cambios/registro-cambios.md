@@ -2,6 +2,16 @@
 
 Este archivo resume cambios técnicos relevantes del proyecto. Los detalles internos del proceso de desarrollo no forman parte de la documentación pública.
 
+## 0.8.1 — 2026-11-28
+
+- `ui.get_tree` con `session_id` respeta el techo de tiempo: devuelve `OPERATION_TIMEOUT` y anula el arriendo en vez de `INTERNAL_ERROR` con el driver colgado aún arrendado.
+- Cerrar un flujo cuya sesión Appium ya terminó responde `ok`: el hueco se libera igualmente.
+- El tiempo de inactividad propio de Appium se calcula desde `ANDROID_MCP_FLOW_IDLE_TIMEOUT`, para que el arnés caduque siempre antes.
+- Los tres tiempos de entorno se validan al arrancar (enteros de 1 a 3600 s) con un mensaje que nombra la variable.
+- Appium se arranca en `127.0.0.1` en el README, el script npm y la campaña ECA; por defecto escuchaba en todas las interfaces.
+- README: licencia ISC (decía MIT), `INVALID_UI_SESSION` en la lista de errores, techo explicado por llamada y animación del sistema completo.
+- Pruebas nuevas que impiden que el README vuelva a desviarse en errores, licencia y animación.
+
 ## 0.8.0 — 2026-08-14
 
 - Catálogo MCP estabilizado en doce herramientas declaradas.

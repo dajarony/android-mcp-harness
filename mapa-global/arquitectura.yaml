@@ -6,8 +6,8 @@
 # Salidas: mapa vivo para revisión y mantenimiento técnico.
 
 system: android-mcp-harness
-version: 0.8.0
-last_updated: 2026-08-14
+version: 0.8.1
+last_updated: 2026-11-28
 sume_version: "1.0"
 
 routes:
@@ -233,3 +233,7 @@ specifications:
     file: docs/faser/reference-client.faser.md
     status: implemented
     purpose: "Declarative external client that proves one complete MCP task"
+  - name: README animation
+    file: scripts/animacion_readme.py
+    status: generated
+    purpose: "Genera docs/media/arnes-en-accion.svg; tests/test_readme_animation.py exige que coincidan"
