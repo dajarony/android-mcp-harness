@@ -190,9 +190,8 @@ def dibujar() -> str:
     add('<circle cx="1040" cy="300" r="260" fill="url(#halo-2)"/>')
     add('<rect x=".75" y=".75" width="1198.5" height="598.5" rx="19.5" fill="none" stroke="#ffffff14"/>')
 
-    # Título.
-    add(_texto(1176, 46, "android-mcp-harness", 22, "url(#degradado-titulo)", peso=800, ancla="end"))
-    add(_texto(1176, 68, "una llamada MCP, de principio a fin", 13, C["tenue"], ancla="end"))
+    # Rótulo de la escena (el nombre del proyecto ya está en el título del README).
+    add(_texto(1176, 62, "una llamada MCP, de principio a fin", 17, "url(#degradado-titulo)", peso=800, ancla="end"))
 
     # Clientes.
     add(_cristal(20, 150, 180, 110))

@@ -11,6 +11,7 @@ Este archivo resume cambios técnicos relevantes del proyecto. Los detalles inte
 - Appium se arranca en `127.0.0.1` en el README, el script npm y la campaña ECA; por defecto escuchaba en todas las interfaces.
 - README: licencia ISC (decía MIT), `INVALID_UI_SESSION` en la lista de errores, techo explicado por llamada y animación del sistema completo.
 - Título del README con letras de bloque en 3D, dibujadas por `scripts/titulo_readme.py` sin fuentes.
+- README sin repeticiones: fuera el diagrama de texto que ya muestra la animación, y la animación deja el nombre del proyecto al título.
 - Pruebas nuevas que impiden que el README vuelva a desviarse en errores, licencia y animación.
 
 ## 0.8.0 — 2026-08-14
