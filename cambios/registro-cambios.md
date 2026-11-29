@@ -5,6 +5,7 @@ Este archivo resume cambios técnicos relevantes del proyecto. Los detalles inte
 ## Sin publicar — 2026-11-28
 
 - Guía `CONTRIBUTING.md`: contrato antes del código, oráculo intocable, banco y campaña, y las líneas que no se cruzan (coordenadas, shell, dispositivos físicos, acciones sin evidencia).
+- Plantillas de issues (fallo con llamada, respuesta y doctor; capacidad como promesa medible) y de PR con la lista de comprobación del contrato; los fallos de seguridad van a un aviso privado.
 - Actualiza Appium a 3.9.1 y UiAutomator2 a 8.7.3, manteniendo sus versiones mayores, y renueva el lockfile para retirar los avisos críticos y altos de sus dependencias.
 - Doctor recomienda `npm run appium`, cuyo script limita la escucha a `127.0.0.1`, en vez de arrancar Appium con su dirección predeterminada.
 - Una regresión comprueba que el remedio publicado por Doctor utiliza el script de arranque y que este conserva la escucha local.
