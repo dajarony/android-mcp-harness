@@ -504,6 +504,11 @@ Un proyecto que esconde dónde no llega no es serio. Esto es lo que hay:
 
 ---
 
+## Contribuir
+
+Las reglas, el entorno y las pruebas que debe pasar un cambio están en
+[`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Licencia
 
 ISC. Ver [`LICENSE`](LICENSE).
