@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" width="960" height="600" role="img" aria-labelledby="arquitectura-dark-title arquitectura-dark-desc" id="arquitectura-dark-root">
+<title id="arquitectura-dark-title">Arquitectura de android-mcp-harness</title>
+<desc id="arquitectura-dark-desc">Un cliente MCP habla por stdio con el servidor y sus contratos; las guardias solo admiten un emulador; observar lee la pantalla por ADB de solo lectura y actuar pasa por la navegación semántica y el ejecutor Appium, que deja una captura como evidencia; las coordenadas y una shell ADB se quedan fuera, en la frontera del equipo local.</desc>
+<defs>
+      <style>#arquitectura-dark-root { color: #e6edf3; font-family: Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      #arquitectura-dark-root .diagram-container { width:100%;overflow-x:auto }</style>
+<marker id="arquitectura-dark-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9198a1"/></marker>
+<marker id="arquitectura-dark-arrow-accent" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#2dd4bf"/></marker>
+<marker id="arquitectura-dark-arrow-link" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#9198a1"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#0d1117"/>
+<rect x="232" y="56" width="712" height="440" rx="8" fill="#e6edf3" stroke="#e6edf3" stroke-width="1" stroke-dasharray="6,4" fill-opacity="0.02" stroke-opacity="0.3"/>
+<rect x="248" y="50" width="168" height="12" rx="2" fill="#0d1117"/>
+<text x="252" y="59" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.14em">TU EQUIPO · SOLO 127.0.0.1</text>
+<path d="M84,200 V128 Q84,120 92,120 H224" fill="none" stroke="#ff7b72" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="224" y1="112" x2="224" y2="128" stroke="#ff7b72" stroke-width="2"/>
+<rect x="124.5" y="100" width="63" height="12" rx="2" fill="#0d1117"/>
+<text x="156" y="109" fill="#ff7b72" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">COORDENADAS</text>
+<text x="156" y="138" fill="#ff7b72" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">INVALID_SELECTOR</text>
+<path d="M84,264 V336 Q84,344 92,344 H224" fill="none" stroke="#ff7b72" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="224" y1="336" x2="224" y2="352" stroke="#ff7b72" stroke-width="2"/>
+<rect x="129.5" y="324" width="53" height="12" rx="2" fill="#0d1117"/>
+<text x="156" y="333" fill="#ff7b72" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">ADB SHELL</text>
+<text x="156" y="362" fill="#ff7b72" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">NO EXISTE</text>
+<path d="M152,232 H262" fill="none" stroke="#2dd4bf" stroke-width="1.6" marker-end="url(#arquitectura-dark-arrow-accent)"/>
+<rect x="175.5" y="212" width="33" height="12" rx="2" fill="#0d1117"/>
+<text x="192" y="221" fill="#2dd4bf" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">STDIO</text>
+<path d="M424,232 H462" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<path d="M608,216 H668 Q676,216 676,208 V154" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<rect x="614" y="196" width="48" height="12" rx="2" fill="#0d1117"/>
+<text x="638" y="205" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">OBSERVAR</text>
+<path d="M536,264 V326" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<rect x="542" y="289" width="38" height="12" rx="2" fill="#0d1117"/>
+<text x="546" y="298" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start" letter-spacing="0.06em">ACTUAR</text>
+<path d="M608,356 H646" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<path d="M792,124 H868 Q876,124 876,132 V198" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<rect x="793.5" y="104" width="73" height="12" rx="2" fill="#0d1117"/>
+<text x="830" y="113" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">LEER PANTALLA</text>
+<path d="M792,356 H868 Q876,356 876,348 V266" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<rect x="798.5" y="364" width="63" height="12" rx="2" fill="#0d1117"/>
+<text x="830" y="373" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle" letter-spacing="0.06em">TAP · TEXTO</text>
+<path d="M720,384 V422" fill="none" stroke="#9198a1" stroke-width="1.2" marker-end="url(#arquitectura-dark-arrow)"/>
+<rect x="726" y="397" width="43" height="12" rx="2" fill="#0d1117"/>
+<text x="730" y="406" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="start" letter-spacing="0.06em">CAPTURA</text>
+<rect x="16" y="200" width="136" height="64" rx="6" fill="#0d1117"/>
+<rect x="16" y="200" width="136" height="64" rx="6" fill="#e6edf3" stroke="#9198a1" stroke-width="1" fill-opacity="0.06"/>
+<text x="84" y="230" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Cliente MCP</text>
+<text x="84" y="246" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">Claude · Codex</text>
+<rect x="264" y="200" width="160" height="64" rx="6" fill="#0d1117"/>
+<rect x="264" y="200" width="160" height="64" rx="6" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="1" fill-opacity="0.10"/>
+<text x="344" y="230" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Servidor MCP</text>
+<text x="344" y="246" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">contratos · 12 tools</text>
+<rect x="464" y="200" width="144" height="64" rx="6" fill="#0d1117"/>
+<rect x="464" y="200" width="144" height="64" rx="6" fill="#2dd4bf" stroke="#2dd4bf" stroke-width="1" stroke-dasharray="4,4" fill-opacity="0.05" stroke-opacity="0.55"/>
+<text x="536" y="230" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Guardias</text>
+<text x="536" y="246" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">solo emulador</text>
+<rect x="648" y="96" width="144" height="56" rx="6" fill="#0d1117"/>
+<rect x="648" y="96" width="144" height="56" rx="6" fill="#161b22" stroke="#e6edf3" stroke-width="1"/>
+<text x="720" y="122" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">ADB</text>
+<text x="720" y="138" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">solo lectura</text>
+<rect x="464" y="328" width="144" height="56" rx="6" fill="#0d1117"/>
+<rect x="464" y="328" width="144" height="56" rx="6" fill="#161b22" stroke="#e6edf3" stroke-width="1"/>
+<text x="536" y="354" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Navegación</text>
+<text x="536" y="370" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">selector semántico</text>
+<rect x="648" y="328" width="144" height="56" rx="6" fill="#0d1117"/>
+<rect x="648" y="328" width="144" height="56" rx="6" fill="#161b22" stroke="#e6edf3" stroke-width="1"/>
+<text x="720" y="354" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Ejecutor Appium</text>
+<text x="720" y="370" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">techo · bloqueo</text>
+<rect x="824" y="200" width="104" height="64" rx="6" fill="#0d1117"/>
+<rect x="824" y="200" width="104" height="64" rx="6" fill="#e6edf3" stroke="#e6edf3" stroke-width="1" fill-opacity="0.03" stroke-opacity="0.3"/>
+<text x="876" y="230" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Emulador</text>
+<text x="876" y="246" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">AVD desechable</text>
+<rect x="648" y="424" width="144" height="48" rx="6" fill="#0d1117"/>
+<rect x="648" y="424" width="144" height="48" rx="6" fill="#e6edf3" stroke="#9198a1" stroke-width="1" fill-opacity="0.05"/>
+<text x="720" y="446" fill="#e6edf3" font-size="12" font-weight="600" font-family="Geist, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">Evidencia PNG</text>
+<text x="720" y="462" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">artifacts/</text>
+<line x1="16" y1="528" x2="944" y2="528" stroke="#e6edf3" stroke-width="0.8" stroke-opacity="0.1"/>
+<text x="16" y="552" fill="#9198a1" font-size="8" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" letter-spacing="0.14em">LEYENDA</text>
+<line x1="96" y1="548" x2="128" y2="548" stroke="#2dd4bf" stroke-width="1.6"/>
+<text x="136" y="552" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">ruta permitida</text>
+<line x1="256" y1="548" x2="284" y2="548" stroke="#ff7b72" stroke-width="1.2" stroke-dasharray="4,3"/>
+<line x1="288" y1="542" x2="288" y2="554" stroke="#ff7b72" stroke-width="2"/>
+<text x="296" y="552" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">bloqueada en la frontera</text>
+<line x1="480" y1="548" x2="512" y2="548" stroke="#9198a1" stroke-width="1.2"/>
+<text x="520" y="552" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">flujo interno</text>
+<rect x="632" y="540" width="32" height="16" rx="3" fill="#2dd4bf" stroke="#2dd4bf" stroke-dasharray="4,4" fill-opacity="0.05" stroke-opacity="0.55"/>
+<text x="672" y="552" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">guardia</text>
+<rect x="752" y="540" width="32" height="16" rx="3" fill="#e6edf3" stroke="#9198a1" fill-opacity="0.05"/>
+<text x="792" y="552" fill="#9198a1" font-size="9" font-family="'Geist Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">evidencia en disco</text>
+</svg>

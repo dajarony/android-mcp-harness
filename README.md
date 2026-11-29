@@ -257,13 +257,13 @@ el modelo con el PNG que quedó en disco.
 Arquitectura **SUME**: cada carpeta es una responsabilidad, cada fichero declara
 su contrato en cabecera.
 
-```mermaid
-flowchart LR
-    A["entradas/<br/>servidor MCP · CLI"] --> B["contratos/<br/>validación · forma pública"]
-    B --> C["logica/<br/>controlador · navegación · seguridad"]
-    C --> D["salidas/<br/>terminal"]
-    C --> E["artifacts/<br/>evidencia PNG"]
-```
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/media/arquitectura-oscuro.svg">
+    <img src="docs/media/arquitectura.svg" width="100%"
+         alt="Arquitectura: un cliente MCP habla por stdio con el servidor y sus contratos; las guardias solo admiten un emulador; observar lee la pantalla por ADB de solo lectura y actuar pasa por la navegación semántica y el ejecutor Appium, que deja una captura como evidencia; las coordenadas y una shell ADB se quedan fuera, en la frontera del equipo local.">
+  </picture>
+</p>
 
 | Carpeta | Responsabilidad |
 |---|---|
