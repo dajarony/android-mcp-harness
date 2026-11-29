@@ -1,0 +1,56 @@
+name: Algo falla
+description: Una herramienta MCP responde mal, se cuelga o no deja evidencia.
+labels: [bug]
+body:
+  - type: input
+    id: herramienta
+    attributes:
+      label: Herramienta MCP
+      placeholder: ui.tap, screen.capture, ui.session.open…
+    validations:
+      required: true
+  - type: textarea
+    id: llamada
+    attributes:
+      label: Llamada
+      description: Los argumentos exactos que envió el cliente.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: respuesta
+    attributes:
+      label: Respuesta completa
+      description: Toda la respuesta, con `ok`, el código de error y la ruta de la evidencia si la hay.
+      render: json
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: Qué esperabas
+      description: Si el oráculo de docs/eca/ dice algo de este caso, cítalo.
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: Salida de doctor
+      description: python -m entradas.comandos.doctor
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: Entorno
+      placeholder: Windows 11 · Python 3.13 · AVD API 36 · Appium 3.9
+  - type: checkboxes
+    id: limites
+    attributes:
+      label: Comprobado
+      options:
+        - label: Es un emulador (los dispositivos físicos no están soportados).
+          required: true
+        - label: Appium escucha solo en 127.0.0.1 (npm run appium).
+          required: true

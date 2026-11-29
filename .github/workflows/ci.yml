@@ -10,6 +10,17 @@ on:
   workflow_dispatch:
 
 jobs:
+  dependency-audit:
+    name: Node dependency security
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Reject high and critical dependency advisories
+        run: npm audit --package-lock-only --audit-level=high
+
   bank:
     name: Unit bank (Python ${{ matrix.python }})
     runs-on: ubuntu-latest

@@ -1,0 +1,37 @@
+name: Nueva capacidad
+description: Propón algo nuevo que el modelo debería poder hacer en Android.
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Aquí una capacidad se declara antes de existir. Cuéntala como promesa
+        medible, no como función: qué se pide, qué vuelve y qué prueba queda.
+  - type: textarea
+    id: para-que
+    attributes:
+      label: Para qué la quiere un agente
+      description: El caso real que hoy no se puede resolver.
+    validations:
+      required: true
+  - type: textarea
+    id: promesa
+    attributes:
+      label: La promesa
+      description: Entrada (sin coordenadas), salida, errores tipados y la evidencia que deja.
+    validations:
+      required: true
+  - type: textarea
+    id: medida
+    attributes:
+      label: Cómo se mediría
+      description: El caso que añadirías al oráculo ECA y a la campaña real.
+  - type: checkboxes
+    id: limites
+    attributes:
+      label: Dentro de los límites
+      options:
+        - label: No necesita coordenadas ni una shell genérica.
+          required: true
+        - label: Funciona en un emulador desechable.
+          required: true

@@ -1,0 +1,261 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600" role="img" aria-labelledby="titulo descripcion">
+<title id="titulo">Android MCP Harness: una llamada de principio a fin</title>
+<desc id="descripcion">Un cliente MCP observa la pantalla por ADB de solo lectura, pulsa «Calendar» por semántica a través de contratos, guardias, bloqueo, ejecutor, Appium, UiAutomator2 y ADB, deja una captura como evidencia, otro cliente recibe EMULATOR_BUSY, y unas coordenadas son rechazadas por el contrato con INVALID_SELECTOR.</desc>
+<defs>
+<linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#021a1f"/><stop offset="1" stop-color="#07223f"/></linearGradient>
+<radialGradient id="halo-1"><stop offset="0" stop-color="#14b8a6" stop-opacity=".28"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo-2"><stop offset="0" stop-color="#3b82f6" stop-opacity=".22"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+<pattern id="puntos" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity=".07"/></pattern>
+<linearGradient id="degradado-titulo" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<linearGradient id="degradado-marco" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset=".6" stop-color="#0ea5e9" stop-opacity=".5"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<linearGradient id="marco-movil" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#334155"/><stop offset="1" stop-color="#0b1020"/></linearGradient>
+<linearGradient id="cabecera-app" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf"/><stop offset="1" stop-color="#60a5fa"/></linearGradient>
+<linearGradient id="barrido" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#60a5fa" stop-opacity="0"/><stop offset="1" stop-color="#60a5fa" stop-opacity=".35"/></linearGradient>
+<filter id="brillo" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+@keyframes f1{from{stroke-dashoffset:0}to{stroke-dashoffset:-28}}
+.f1{animation:f1 0.9s linear infinite}
+@keyframes v2{0.000%{opacity:0} 4.167%{opacity:0} 5.000%{opacity:1} 6.667%{opacity:1} 7.500%{opacity:0} 31.389%{opacity:0} 32.222%{opacity:1} 33.889%{opacity:1} 34.722%{opacity:0} 100.000%{opacity:0}}
+.v2{opacity:0;animation:v2 18s linear infinite}
+@keyframes v3{0.000%{opacity:0} 5.833%{opacity:0} 6.667%{opacity:1} 8.333%{opacity:1} 9.167%{opacity:0} 33.056%{opacity:0} 33.889%{opacity:1} 35.556%{opacity:1} 36.389%{opacity:0} 100.000%{opacity:0}}
+.v3{opacity:0;animation:v3 18s linear infinite}
+@keyframes v4{0.000%{opacity:0} 7.500%{opacity:0} 8.333%{opacity:1} 10.000%{opacity:1} 10.833%{opacity:0} 34.722%{opacity:0} 35.556%{opacity:1} 37.222%{opacity:1} 38.056%{opacity:0} 100.000%{opacity:0}}
+.v4{opacity:0;animation:v4 18s linear infinite}
+@keyframes v5{0.000%{opacity:0} 36.389%{opacity:0} 37.222%{opacity:1} 38.889%{opacity:1} 39.722%{opacity:0} 100.000%{opacity:0}}
+.v5{opacity:0;animation:v5 18s linear infinite}
+@keyframes v6{0.000%{opacity:1} 8.056%{opacity:1} 8.889%{opacity:0} 21.944%{opacity:0} 22.778%{opacity:1} 35.278%{opacity:1} 36.111%{opacity:0} 61.111%{opacity:0} 61.944%{opacity:1} 100.000%{opacity:1}}
+.v6{opacity:0;animation:v6 18s linear infinite}
+@keyframes v7{0.000%{opacity:0} 8.056%{opacity:0} 8.889%{opacity:1} 21.944%{opacity:1} 22.778%{opacity:0} 35.278%{opacity:0} 36.111%{opacity:1} 61.111%{opacity:1} 61.944%{opacity:0} 100.000%{opacity:0}}
+.v7{opacity:0;animation:v7 18s linear infinite}
+@keyframes v8{0.000%{opacity:1} 8.056%{opacity:1} 8.889%{opacity:0} 21.944%{opacity:0} 22.778%{opacity:1} 35.278%{opacity:1} 36.111%{opacity:0} 61.111%{opacity:0} 61.944%{opacity:1} 100.000%{opacity:1}}
+.v8{opacity:0;animation:v8 18s linear infinite}
+@keyframes v9{0.000%{opacity:0} 8.056%{opacity:0} 8.889%{opacity:1} 21.944%{opacity:1} 22.778%{opacity:0} 35.278%{opacity:0} 36.111%{opacity:1} 61.111%{opacity:1} 61.944%{opacity:0} 100.000%{opacity:0}}
+.v9{opacity:0;animation:v9 18s linear infinite}
+@keyframes g10{0%{transform:rotate(0)} 37.778%{transform:rotate(0)} 55.556%{transform:rotate(320deg)} 55.833%{transform:rotate(0)} 100%{transform:rotate(0)}}
+.g10{transform-box:view-box;transform-origin:682px 186px;animation:g10 18s linear infinite}
+@keyframes v11{0.000%{opacity:0} 32.222%{opacity:0} 33.056%{opacity:1} 60.556%{opacity:1} 61.389%{opacity:0} 100.000%{opacity:0}}
+.v11{opacity:0;animation:v11 18s linear infinite}
+@keyframes v12{0.000%{opacity:0} 33.889%{opacity:0} 34.722%{opacity:1} 60.556%{opacity:1} 61.389%{opacity:0} 100.000%{opacity:0}}
+.v12{opacity:0;animation:v12 18s linear infinite}
+@keyframes v13{0.000%{opacity:0} 35.556%{opacity:0} 36.389%{opacity:1} 60.556%{opacity:1} 61.389%{opacity:0} 100.000%{opacity:0}}
+.v13{opacity:0;animation:v13 18s linear infinite}
+@keyframes v14{0.000%{opacity:0} 37.222%{opacity:0} 38.056%{opacity:1} 60.556%{opacity:1} 61.389%{opacity:0} 100.000%{opacity:0}}
+.v14{opacity:0;animation:v14 18s linear infinite}
+@keyframes s15{0%{transform:translateX(0)} 74.722%{transform:translateX(0)} 75.056%{transform:translateX(-7px)} 75.389%{transform:translateX(7px)} 75.722%{transform:translateX(-6px)} 76.056%{transform:translateX(6px)} 76.389%{transform:translateX(-4px)} 76.722%{transform:translateX(4px)} 77.056%{transform:translateX(-2px)} 77.389%{transform:translateX(0px)} 100%{transform:translateX(0)}}
+.s15{animation:s15 18s linear infinite}
+@keyframes v16{0.000%{opacity:0} 73.889%{opacity:0} 74.722%{opacity:1} 87.222%{opacity:1} 88.056%{opacity:0} 100.000%{opacity:0}}
+.v16{opacity:0;animation:v16 18s linear infinite}
+@keyframes v17{0.000%{opacity:0} 52.500%{opacity:0} 53.333%{opacity:1} 58.889%{opacity:1} 59.722%{opacity:0} 100.000%{opacity:0}}
+.v17{opacity:0;animation:v17 18s linear infinite}
+@keyframes v18{0.000%{opacity:0} 52.500%{opacity:0} 53.333%{opacity:1} 68.333%{opacity:1} 69.167%{opacity:0} 100.000%{opacity:0}}
+.v18{opacity:0;animation:v18 18s linear infinite}
+@keyframes v19{0.000%{opacity:0} 52.500%{opacity:0} 53.333%{opacity:1} 68.333%{opacity:1} 69.167%{opacity:0} 100.000%{opacity:0}}
+.v19{opacity:0;animation:v19 18s linear infinite}
+@keyframes c20{0%{transform:scale(.2);opacity:0} 41.778%{transform:scale(.2);opacity:0} 42.000%{transform:scale(.3);opacity:.9} 45.556%{transform:scale(2.4);opacity:0} 100%{transform:scale(2.4);opacity:0}}
+.c20{transform-box:fill-box;transform-origin:center;opacity:0;animation:c20 18s linear infinite}
+@keyframes v21{0.000%{opacity:0} 41.389%{opacity:0} 42.222%{opacity:1} 53.333%{opacity:1} 54.167%{opacity:0} 100.000%{opacity:0}}
+.v21{opacity:0;animation:v21 18s linear infinite}
+@keyframes v22{0.000%{opacity:0} 38.889%{opacity:0} 39.722%{opacity:1} 41.389%{opacity:1} 42.222%{opacity:0} 100.000%{opacity:0}}
+.v22{opacity:0;animation:v22 18s linear infinite}
+@keyframes v23{0.000%{opacity:0} 40.556%{opacity:0} 41.389%{opacity:1} 43.056%{opacity:1} 43.889%{opacity:0} 100.000%{opacity:0}}
+.v23{opacity:0;animation:v23 18s linear infinite}
+@keyframes v24{0.000%{opacity:0} 11.944%{opacity:0} 12.778%{opacity:1} 14.444%{opacity:1} 15.278%{opacity:0} 17.222%{opacity:0} 18.056%{opacity:1} 19.444%{opacity:1} 20.278%{opacity:0} 42.222%{opacity:0} 43.056%{opacity:1} 44.722%{opacity:1} 45.556%{opacity:0} 100.000%{opacity:0}}
+.v24{opacity:0;animation:v24 18s linear infinite}
+@keyframes v25{0.000%{opacity:0} 43.611%{opacity:0} 44.444%{opacity:0.35} 47.778%{opacity:0.35} 48.611%{opacity:0} 100.000%{opacity:0}}
+.v25{opacity:0;animation:v25 18s linear infinite}
+@keyframes o26{0%{transform:scale(.2);opacity:0} 44.722%{transform:scale(.2);opacity:0} 45.000%{transform:scale(.3);opacity:.7} 48.611%{transform:scale(2);opacity:0} 100%{transform:scale(2);opacity:0}}
+.o26{transform-box:fill-box;transform-origin:center;opacity:0;animation:o26 18s linear infinite}
+@keyframes o27{0%{transform:scale(.2);opacity:0} 45.389%{transform:scale(.2);opacity:0} 45.667%{transform:scale(.3);opacity:.7} 49.278%{transform:scale(2);opacity:0} 100%{transform:scale(2);opacity:0}}
+.o27{transform-box:fill-box;transform-origin:center;opacity:0;animation:o27 18s linear infinite}
+@keyframes v28{0.000%{opacity:0} 46.944%{opacity:0} 47.778%{opacity:1} 68.333%{opacity:1} 69.167%{opacity:0} 100.000%{opacity:0}}
+.v28{opacity:0;animation:v28 18s linear infinite}
+@keyframes r29{0.000%{transform:translate(992px,108px);opacity:0} 12.500%{transform:translate(992px,108px);opacity:0} 12.778%{transform:translate(992px,108px);opacity:1} 16.667%{transform:translate(992px,452px);opacity:1} 17.222%{transform:translate(992px,452px);opacity:0} 100.000%{transform:translate(992px,452px);opacity:0}}
+.r29{opacity:0;animation:r29 18s ease-in-out infinite}
+@keyframes v30{0.000%{opacity:0} 48.500%{opacity:0} 49.167%{opacity:0.9} 49.722%{opacity:0.9} 50.389%{opacity:0} 100.000%{opacity:0}}
+.v30{opacity:0;animation:v30 18s linear infinite}
+@keyframes r31{0.000%{transform:translate(200px,205px);opacity:0} 3.056%{transform:translate(200px,205px);opacity:0} 3.333%{transform:translate(200px,205px);opacity:1} 5.556%{transform:translate(310px,205px);opacity:1} 7.222%{transform:translate(430px,205px);opacity:1} 8.889%{transform:translate(550px,205px);opacity:1} 10.833%{transform:translate(550px,328px);opacity:1} 12.778%{transform:translate(872px,328px);opacity:1} 15.000%{transform:translate(985px,328px);opacity:1} 15.556%{transform:translate(985px,328px);opacity:0} 100.000%{transform:translate(985px,328px);opacity:0}}
+.r31{opacity:0;animation:r31 18s ease-in-out infinite}
+@keyframes r32{0.000%{transform:translate(985px,328px);opacity:0} 16.667%{transform:translate(985px,328px);opacity:0} 16.944%{transform:translate(985px,328px);opacity:1} 18.611%{transform:translate(872px,328px);opacity:1} 20.278%{transform:translate(550px,328px);opacity:1} 21.389%{transform:translate(550px,205px);opacity:1} 23.611%{transform:translate(200px,205px);opacity:1} 24.167%{transform:translate(200px,205px);opacity:0} 100.000%{transform:translate(200px,205px);opacity:0}}
+.r32{opacity:0;animation:r32 18s ease-in-out infinite}
+@keyframes r33{0.000%{transform:translate(200px,205px);opacity:0} 30.278%{transform:translate(200px,205px);opacity:0} 30.556%{transform:translate(200px,205px);opacity:1} 32.778%{transform:translate(310px,205px);opacity:1} 34.444%{transform:translate(430px,205px);opacity:1} 36.111%{transform:translate(550px,205px);opacity:1} 37.778%{transform:translate(682px,205px);opacity:1} 39.722%{transform:translate(872px,172px);opacity:1} 41.389%{transform:translate(872px,250px);opacity:1} 43.056%{transform:translate(872px,328px);opacity:1} 44.722%{transform:translate(1046px,222px);opacity:1} 45.278%{transform:translate(1046px,222px);opacity:0} 100.000%{transform:translate(1046px,222px);opacity:0}}
+.r33{opacity:0;animation:r33 18s ease-in-out infinite}
+@keyframes r34{0.000%{transform:translate(200px,358px);opacity:0} 38.611%{transform:translate(200px,358px);opacity:0} 38.889%{transform:translate(200px,358px);opacity:1} 41.944%{transform:translate(545px,250px);opacity:1} 45.278%{transform:translate(200px,358px);opacity:1} 45.833%{transform:translate(200px,358px);opacity:0} 100.000%{transform:translate(200px,358px);opacity:0}}
+.r34{opacity:0;animation:r34 18s ease-in-out infinite}
+@keyframes r35{0.000%{transform:translate(1066px,300px);opacity:0} 49.444%{transform:translate(1066px,300px);opacity:0} 49.722%{transform:translate(1066px,300px);opacity:1} 53.333%{transform:translate(716px,402px);opacity:1} 53.889%{transform:translate(716px,402px);opacity:0} 100.000%{transform:translate(716px,402px);opacity:0}}
+.r35{opacity:0;animation:r35 18s ease-in-out infinite}
+@keyframes r36{0.000%{transform:translate(682px,205px);opacity:0} 54.167%{transform:translate(682px,205px);opacity:0} 54.444%{transform:translate(682px,205px);opacity:1} 56.111%{transform:translate(550px,205px);opacity:1} 57.778%{transform:translate(430px,205px);opacity:1} 59.444%{transform:translate(310px,205px);opacity:1} 61.111%{transform:translate(200px,205px);opacity:1} 61.667%{transform:translate(200px,205px);opacity:0} 100.000%{transform:translate(200px,205px);opacity:0}}
+.r36{opacity:0;animation:r36 18s ease-in-out infinite}
+@keyframes r37{0.000%{transform:translate(200px,205px);opacity:0} 71.944%{transform:translate(200px,205px);opacity:0} 72.222%{transform:translate(200px,205px);opacity:1} 74.722%{transform:translate(300px,205px);opacity:1} 75.278%{transform:translate(300px,205px);opacity:0} 100.000%{transform:translate(300px,205px);opacity:0}}
+.r37{opacity:0;animation:r37 18s ease-in-out infinite}
+@keyframes r38{0.000%{transform:translate(300px,205px);opacity:0} 77.500%{transform:translate(300px,205px);opacity:0} 77.778%{transform:translate(300px,205px);opacity:1} 81.111%{transform:translate(200px,205px);opacity:1} 81.667%{transform:translate(200px,205px);opacity:0} 100.000%{transform:translate(200px,205px);opacity:0}}
+.r38{opacity:0;animation:r38 18s ease-in-out infinite}
+@keyframes v39{0.000%{opacity:0} 0.833%{opacity:0} 1.667%{opacity:1} 21.667%{opacity:1} 22.500%{opacity:0} 100.000%{opacity:0}}
+.v39{opacity:0;animation:v39 18s linear infinite}
+@keyframes v40{0.000%{opacity:0} 21.944%{opacity:0} 22.778%{opacity:1} 27.500%{opacity:1} 28.333%{opacity:0} 100.000%{opacity:0}}
+.v40{opacity:0;animation:v40 18s linear infinite}
+@keyframes v41{0.000%{opacity:0} 28.056%{opacity:0} 28.889%{opacity:1} 60.278%{opacity:1} 61.111%{opacity:0} 100.000%{opacity:0}}
+.v41{opacity:0;animation:v41 18s linear infinite}
+@keyframes v42{0.000%{opacity:0} 60.278%{opacity:0} 61.111%{opacity:1} 68.889%{opacity:1} 69.722%{opacity:0} 100.000%{opacity:0}}
+.v42{opacity:0;animation:v42 18s linear infinite}
+@keyframes v43{0.000%{opacity:0} 70.000%{opacity:0} 70.833%{opacity:1} 80.833%{opacity:1} 81.667%{opacity:0} 100.000%{opacity:0}}
+.v43{opacity:0;animation:v43 18s linear infinite}
+@keyframes v44{0.000%{opacity:0} 80.278%{opacity:0} 81.111%{opacity:1} 98.333%{opacity:1} 99.167%{opacity:0} 100.000%{opacity:0}}
+.v44{opacity:0;animation:v44 18s linear infinite}
+@keyframes v45{0.000%{opacity:1} 27.778%{opacity:1} 29.167%{opacity:0} 100.000%{opacity:0}}
+.v45{opacity:0;animation:v45 18s linear infinite}
+@keyframes v46{0.000%{opacity:0} 26.389%{opacity:0} 27.778%{opacity:1} 41.389%{opacity:1} 42.778%{opacity:0} 100.000%{opacity:0}}
+.v46{opacity:0;animation:v46 18s linear infinite}
+@keyframes v47{0.000%{opacity:0} 40.000%{opacity:0} 41.389%{opacity:1} 53.333%{opacity:1} 54.722%{opacity:0} 100.000%{opacity:0}}
+.v47{opacity:0;animation:v47 18s linear infinite}
+@keyframes v48{0.000%{opacity:0} 51.944%{opacity:0} 53.333%{opacity:1} 69.444%{opacity:1} 70.833%{opacity:0} 100.000%{opacity:0}}
+.v48{opacity:0;animation:v48 18s linear infinite}
+@keyframes v49{0.000%{opacity:0} 68.056%{opacity:0} 69.444%{opacity:1} 98.889%{opacity:1} 100.000%{opacity:0}}
+.v49{opacity:0;animation:v49 18s linear infinite}
+@keyframes v50{0.000%{opacity:1} 27.778%{opacity:1} 29.167%{opacity:0} 100.000%{opacity:0}}
+.v50{opacity:0;animation:v50 18s linear infinite}
+@keyframes v51{0.000%{opacity:1} 27.778%{opacity:1} 29.167%{opacity:0} 100.000%{opacity:0}}
+.v51{opacity:0;animation:v51 18s linear infinite}
+@keyframes v52{0.000%{opacity:0} 26.389%{opacity:0} 27.778%{opacity:1} 69.444%{opacity:1} 70.833%{opacity:0} 100.000%{opacity:0}}
+.v52{opacity:0;animation:v52 18s linear infinite}
+@keyframes v53{0.000%{opacity:0} 26.389%{opacity:0} 27.778%{opacity:1} 69.444%{opacity:1} 70.833%{opacity:0} 100.000%{opacity:0}}
+.v53{opacity:0;animation:v53 18s linear infinite}
+@keyframes v54{0.000%{opacity:0} 68.056%{opacity:0} 69.444%{opacity:1} 98.889%{opacity:1} 100.000%{opacity:0}}
+.v54{opacity:0;animation:v54 18s linear infinite}
+@keyframes v55{0.000%{opacity:0} 68.056%{opacity:0} 69.444%{opacity:1} 98.889%{opacity:1} 100.000%{opacity:0}}
+.v55{opacity:0;animation:v55 18s linear infinite}
+</style>
+<rect width="1200" height="600" rx="20" fill="url(#fondo)"/>
+<rect width="1200" height="600" rx="20" fill="url(#puntos)"/>
+<circle cx="420" cy="230" r="330" fill="url(#halo-1)"/>
+<circle cx="1040" cy="300" r="260" fill="url(#halo-2)"/>
+<rect x=".75" y=".75" width="1198.5" height="598.5" rx="19.5" fill="none" stroke="#ffffff14"/>
+<text x="1176" y="62" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="url(#degradado-titulo)" text-anchor="end">una llamada MCP, de principio a fin</text>
+<rect x="20" y="150" width="180" height="110" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g transform="translate(110 178)"><path d="M0 -11 C1.5 -3 3 -1.5 11 0 C3 1.5 1.5 3 0 11 C-1.5 3 -3 1.5 -11 0 C-3 -1.5 -1.5 -3 0 -11Z" fill="#2dd4bf" filter="url(#brillo)"/></g>
+<text x="110" y="214" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="700" fill="#e5e7eb" text-anchor="middle">Cliente MCP</text>
+<text x="110" y="236" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="middle">el modelo</text>
+<rect x="20" y="330" width="180" height="58" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<text x="110" y="355" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e5e7eb" text-anchor="middle">otro cliente</text>
+<text x="110" y="375" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="middle">a la vez</text>
+<text x="220" y="194" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="middle">stdio</text>
+<rect x="240" y="118" width="522" height="348" rx="18" fill="#ffffff06" stroke="url(#degradado-marco)" stroke-width="2"/>
+<text x="258" y="146" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#2dd4bf" text-anchor="start" letter-spacing="2.5">ARNÉS MCP</text>
+<path d="M200 205 L256 205" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M200 205 L256 205" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<path d="M364 205 L376 205" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M364 205 L376 205" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<path d="M484 205 L496 205" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M484 205 L496 205" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<path d="M604 205 L620 205" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M604 205 L620 205" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<rect x="256" y="166" width="108" height="80" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v2"><rect x="256" y="166" width="108" height="80" rx="14" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-width="2" filter="url(#brillo)"/></g>
+<g transform="translate(310 186)"><rect x="-7" y="-9" width="14" height="18" rx="2.5" fill="none" stroke="#94a3b8" stroke-width="1.8"/><path d="M-3.5 -3.5h7M-3.5 0.5h7M-3.5 4.5h4" stroke="#94a3b8" stroke-width="1.6" stroke-linecap="round"/></g>
+<text x="310" y="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e5e7eb" text-anchor="middle">Contratos</text>
+<text x="310" y="234" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">valida la intención</text>
+<rect x="376" y="166" width="108" height="80" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v3"><rect x="376" y="166" width="108" height="80" rx="14" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-width="2" filter="url(#brillo)"/></g>
+<g transform="translate(430 186)"><path d="M0 -10 L8 -6.5 V0 C8 5 4.5 8.5 0 10 C-4.5 8.5 -8 5 -8 0 V-6.5 Z" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linejoin="round"/><path d="M-3.5 0 L-1 2.6 L4 -2.6" fill="none" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/></g>
+<text x="430" y="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e5e7eb" text-anchor="middle">Guardias</text>
+<text x="430" y="234" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">solo emulador local</text>
+<rect x="496" y="166" width="108" height="80" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v4"><rect x="496" y="166" width="108" height="80" rx="14" fill="#fbbf24" fill-opacity=".12" stroke="#fbbf24" stroke-width="2" filter="url(#brillo)"/></g>
+<text x="550" y="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e5e7eb" text-anchor="middle">Bloqueo</text>
+<rect x="620" y="166" width="124" height="80" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v5"><rect x="620" y="166" width="124" height="80" rx="14" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-width="2" filter="url(#brillo)"/></g>
+<g transform="translate(682 186)"><circle r="8.5" fill="none" stroke="#94a3b8" stroke-width="1.8"/><path d="M-2.5 -12h5" stroke="#94a3b8" stroke-width="1.8" stroke-linecap="round"/></g>
+<text x="682" y="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e5e7eb" text-anchor="middle">Ejecutor</text>
+<text x="682" y="234" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">techo de 90 s</text>
+<g transform="translate(550 184)" class="v6"><rect x="-7.5" y="-2" width="15" height="12" rx="2.5" fill="#a3e635"/><path d="M-4.5 -2 V-6 A4.5 4.5 0 0 1 4.5 -6 V-4" fill="none" stroke="#a3e635" stroke-width="2.2" transform="translate(0 -3)"/></g>
+<g transform="translate(550 184)" class="v7" filter="url(#brillo)"><rect x="-7.5" y="-2" width="15" height="12" rx="2.5" fill="#fbbf24"/><path d="M-4.5 -2 V-6 A4.5 4.5 0 0 1 4.5 -6 V-2" fill="none" stroke="#fbbf24" stroke-width="2.2"/></g>
+<text x="550" y="234" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#a3e635" text-anchor="middle" class="v8">● libre</text>
+<text x="550" y="234" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="700" fill="#fbbf24" text-anchor="middle" class="v9">● ocupado</text>
+<path d="M682 186 V180" stroke="#fbbf24" stroke-width="2" stroke-linecap="round" class="g10"/>
+<g class="v11"><circle cx="354" cy="172" r="9" fill="#a3e635" filter="url(#brillo)"/><path d="M350 172 l3 3 l5 -6" fill="none" stroke="#0b1020" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="v12"><circle cx="474" cy="172" r="9" fill="#a3e635" filter="url(#brillo)"/><path d="M470 172 l3 3 l5 -6" fill="none" stroke="#0b1020" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="v13"><circle cx="594" cy="172" r="9" fill="#a3e635" filter="url(#brillo)"/><path d="M590 172 l3 3 l5 -6" fill="none" stroke="#0b1020" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="v14"><circle cx="734" cy="172" r="9" fill="#a3e635" filter="url(#brillo)"/><path d="M730 172 l3 3 l5 -6" fill="none" stroke="#0b1020" stroke-width="2.2" stroke-linecap="round"/></g>
+<g class="v16"><g class="s15"><rect x="256" y="166" width="108" height="80" rx="14" fill="#2a0f1c" stroke="#fb7185" stroke-width="2" filter="url(#brillo)"/><path d="M302 178 l16 16 M318 178 l-16 16" stroke="#fb7185" stroke-width="3.2" stroke-linecap="round"/><text x="310" y="216" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#fb7185" text-anchor="middle">Contratos</text><text x="310" y="234" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#fb7185" text-anchor="middle">no es un selector</text></g></g>
+<path d="M550 246 L550 328 L802 328" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M550 246 L550 328 L802 328" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<text x="566" y="318" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#60a5fa" text-anchor="start">observar · ADB de solo lectura</text>
+<rect x="498" y="362" width="248" height="90" rx="14" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v17"><rect x="498" y="362" width="248" height="90" rx="14" fill="#a3e635" fill-opacity=".12" stroke="#a3e635" stroke-width="2" filter="url(#brillo)"/></g>
+<text x="514" y="388" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" font-weight="700" fill="#e5e7eb" text-anchor="start">Evidencia</text>
+<text x="590" y="388" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5" font-weight="400" fill="#94a3b8" text-anchor="start">artifacts/</text>
+<text x="514" y="412" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" font-weight="400" fill="#a3e635" text-anchor="start" class="v18">artifact://…-ui-tap.png</text>
+<text x="514" y="436" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#94a3b8" text-anchor="start">un PNG plano no es prueba</text>
+<g class="v19"><rect x="702" y="376" width="30" height="52" rx="6" fill="#f8fafc"/><rect x="706" y="382" width="22" height="8" rx="2" fill="#3b82f6"/><rect x="706" y="394" width="22" height="5" rx="2" fill="#cbd5e1"/><rect x="706" y="402" width="22" height="5" rx="2" fill="#cbd5e1"/></g>
+<circle cx="545" cy="250" r="14" fill="none" stroke="#fb7185" stroke-width="3" class="c20"/>
+<g class="v21"><text x="262" y="416" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="800" fill="#fb7185" text-anchor="start" filter="url(#brillo)">EMULATOR_BUSY</text><text x="262" y="438" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#94a3b8" text-anchor="start">al instante, sin cola</text></g>
+<path d="M744 205 L772 205 L772 172 L802 172" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M744 205 L772 205 L772 172 L802 172" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<path d="M872 197 L872 225" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M872 197 L872 225" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<path d="M872 275 L872 303" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M872 275 L872 303" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<path d="M942 328 L980 328" fill="none" stroke="#ffffff22" stroke-width="2"/><path d="M942 328 L980 328" fill="none" stroke="#2dd4bf" stroke-opacity=".55" stroke-width="2" stroke-dasharray="3 11" stroke-linecap="round" class="f1"/>
+<rect x="802" y="147" width="140" height="50" rx="12" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v22"><rect x="802" y="147" width="140" height="50" rx="12" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-width="2" filter="url(#brillo)"/></g>
+<text x="872" y="169" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e5e7eb" text-anchor="middle">Appium</text>
+<text x="872" y="187" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">127.0.0.1:4723</text>
+<rect x="802" y="225" width="140" height="50" rx="12" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v23"><rect x="802" y="225" width="140" height="50" rx="12" fill="#2dd4bf" fill-opacity=".12" stroke="#2dd4bf" stroke-width="2" filter="url(#brillo)"/></g>
+<text x="872" y="247" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e5e7eb" text-anchor="middle">UiAutomator2</text>
+<text x="872" y="265" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">pulsa por semántica</text>
+<rect x="802" y="303" width="140" height="50" rx="12" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v24"><rect x="802" y="303" width="140" height="50" rx="12" fill="#60a5fa" fill-opacity=".12" stroke="#60a5fa" stroke-width="2" filter="url(#brillo)"/></g>
+<text x="872" y="325" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="700" fill="#e5e7eb" text-anchor="middle">ADB</text>
+<text x="872" y="343" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" font-weight="400" fill="#94a3b8" text-anchor="middle">comandos fijos</text>
+<rect x="980" y="94" width="190" height="402" rx="32" fill="url(#marco-movil)" stroke="#ffffff30" stroke-width="1.5"/>
+<rect x="992" y="106" width="166" height="378" rx="22" fill="#f8fafc"/>
+<rect x="1052" y="114" width="46" height="10" rx="5" fill="#0b1020"/>
+<text x="1006" y="140" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" font-weight="600" fill="#64748b" text-anchor="start">12:00</text>
+<text x="1006" y="172" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" font-weight="800" fill="#0f172a" text-anchor="start">Apps</text>
+<rect x="1000" y="202" width="150" height="42" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="1009" y="211" width="24" height="24" rx="7" fill="#3b82f6"/>
+<text x="1042" y="228" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">Calendar</text>
+<rect x="1000" y="250" width="150" height="42" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="1009" y="259" width="24" height="24" rx="7" fill="#f59e0b"/>
+<text x="1042" y="276" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">Clock</text>
+<rect x="1000" y="298" width="150" height="42" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="1009" y="307" width="24" height="24" rx="7" fill="#10b981"/>
+<text x="1042" y="324" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">Contacts</text>
+<rect x="1000" y="346" width="150" height="42" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="1009" y="355" width="24" height="24" rx="7" fill="#ef4444"/>
+<text x="1042" y="372" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">Maps</text>
+<rect x="1000" y="394" width="150" height="42" rx="10" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="1009" y="403" width="24" height="24" rx="7" fill="#64748b"/>
+<text x="1042" y="420" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" font-weight="600" fill="#0f172a" text-anchor="start">Settings</text>
+<rect x="1000" y="202" width="150" height="42" rx="10" fill="#2dd4bf" class="v25"/>
+<circle cx="1046" cy="222" r="16" fill="none" stroke="#0d9488" stroke-width="3" class="o26"/>
+<circle cx="1046" cy="222" r="16" fill="none" stroke="#0d9488" stroke-width="3" class="o27"/>
+<g class="v28"><rect x="992" y="106" width="166" height="378" rx="22" fill="#f8fafc"/><path d="M992 128 a22 22 0 0 1 22 -22 h122 a22 22 0 0 1 22 22 v80 h-166 Z" fill="url(#cabecera-app)"/><rect x="1052" y="114" width="46" height="10" rx="5" fill="#0b1020"/><rect x="1006" y="146" width="34" height="34" rx="10" fill="#ffffff" fill-opacity=".95"/><rect x="1012" y="156" width="22" height="18" rx="3" fill="#3b82f6"/><text x="1048" y="162" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="800" fill="#ffffff" text-anchor="start">Calendar</text><text x="1048" y="178" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#e0e7ff" text-anchor="start">App info</text><rect x="1000" y="222" width="150" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/><text x="1012" y="247" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">Abrir</text><rect x="1000" y="268" width="150" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/><text x="1012" y="293" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">Notificaciones</text><rect x="1000" y="314" width="150" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/><text x="1012" y="339" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">Permisos</text><rect x="1000" y="360" width="150" height="40" rx="10" fill="#ffffff" stroke="#e2e8f0"/><text x="1012" y="385" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#0f172a" text-anchor="start">Almacenamiento</text></g>
+<g class="r29"><rect width="166" height="30" fill="url(#barrido)"/><rect y="28" width="166" height="2.5" fill="#60a5fa" filter="url(#brillo)"/></g>
+<rect x="992" y="106" width="166" height="378" rx="22" fill="#ffffff" class="v30"/>
+<circle class="r31" style="animation-delay:0.180s" r="2.2" fill="#60a5fa" opacity="0.1"/><circle class="r31" style="animation-delay:0.135s" r="3.4" fill="#60a5fa" opacity="0.2"/><circle class="r31" style="animation-delay:0.090s" r="4.6" fill="#60a5fa" opacity="0.3"/><circle class="r31" style="animation-delay:0.045s" r="5.8" fill="#60a5fa" opacity="0.4"/><g class="r31"><circle r="13" fill="#60a5fa" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#60a5fa"/><circle r="3.2" fill="#ffffff"/></g>
+<circle class="r32" style="animation-delay:0.180s" r="2.2" fill="#a3e635" opacity="0.1"/><circle class="r32" style="animation-delay:0.135s" r="3.4" fill="#a3e635" opacity="0.2"/><circle class="r32" style="animation-delay:0.090s" r="4.6" fill="#a3e635" opacity="0.3"/><circle class="r32" style="animation-delay:0.045s" r="5.8" fill="#a3e635" opacity="0.4"/><g class="r32"><circle r="13" fill="#a3e635" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#a3e635"/><circle r="3.2" fill="#ffffff"/></g>
+<circle class="r33" style="animation-delay:0.180s" r="2.2" fill="#2dd4bf" opacity="0.1"/><circle class="r33" style="animation-delay:0.135s" r="3.4" fill="#2dd4bf" opacity="0.2"/><circle class="r33" style="animation-delay:0.090s" r="4.6" fill="#2dd4bf" opacity="0.3"/><circle class="r33" style="animation-delay:0.045s" r="5.8" fill="#2dd4bf" opacity="0.4"/><g class="r33"><circle r="13" fill="#2dd4bf" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#2dd4bf"/><circle r="3.2" fill="#ffffff"/></g>
+<circle class="r34" style="animation-delay:0.180s" r="2.2" fill="#fb7185" opacity="0.1"/><circle class="r34" style="animation-delay:0.135s" r="3.4" fill="#fb7185" opacity="0.2"/><circle class="r34" style="animation-delay:0.090s" r="4.6" fill="#fb7185" opacity="0.3"/><circle class="r34" style="animation-delay:0.045s" r="5.8" fill="#fb7185" opacity="0.4"/><g class="r34"><circle r="13" fill="#fb7185" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#fb7185"/><circle r="3.2" fill="#ffffff"/></g>
+<g class="r35"><g transform="rotate(-10)" filter="url(#brillo)"><rect x="-15" y="-19" width="30" height="38" rx="4" fill="#a3e635"/><text x="0" y="4" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9.5" font-weight="800" fill="#06281c" text-anchor="middle">PNG</text></g></g>
+<circle class="r36" style="animation-delay:0.180s" r="2.2" fill="#a3e635" opacity="0.1"/><circle class="r36" style="animation-delay:0.135s" r="3.4" fill="#a3e635" opacity="0.2"/><circle class="r36" style="animation-delay:0.090s" r="4.6" fill="#a3e635" opacity="0.3"/><circle class="r36" style="animation-delay:0.045s" r="5.8" fill="#a3e635" opacity="0.4"/><g class="r36"><circle r="13" fill="#a3e635" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#a3e635"/><circle r="3.2" fill="#ffffff"/></g>
+<circle class="r37" style="animation-delay:0.180s" r="2.2" fill="#fb7185" opacity="0.1"/><circle class="r37" style="animation-delay:0.135s" r="3.4" fill="#fb7185" opacity="0.2"/><circle class="r37" style="animation-delay:0.090s" r="4.6" fill="#fb7185" opacity="0.3"/><circle class="r37" style="animation-delay:0.045s" r="5.8" fill="#fb7185" opacity="0.4"/><g class="r37"><circle r="13" fill="#fb7185" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#fb7185"/><circle r="3.2" fill="#ffffff"/></g>
+<circle class="r38" style="animation-delay:0.180s" r="2.2" fill="#fb7185" opacity="0.1"/><circle class="r38" style="animation-delay:0.135s" r="3.4" fill="#fb7185" opacity="0.2"/><circle class="r38" style="animation-delay:0.090s" r="4.6" fill="#fb7185" opacity="0.3"/><circle class="r38" style="animation-delay:0.045s" r="5.8" fill="#fb7185" opacity="0.4"/><g class="r38"><circle r="13" fill="#fb7185" opacity=".35" filter="url(#brillo)"/><circle r="7.5" fill="#fb7185"/><circle r="3.2" fill="#ffffff"/></g>
+<g class="v39"><rect x="20" y="40" width="430" height="50" rx="14" fill="#0b1020cc" stroke="#60a5fa" stroke-width="1.6" filter="url(#brillo)"/><rect x="20" y="40" width="430" height="50" rx="14" fill="#60a5fa" fill-opacity=".08"/><text x="38" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#e5e7eb" text-anchor="start">→ ui.get_tree</text></g>
+<g class="v40"><rect x="20" y="40" width="430" height="50" rx="14" fill="#0b1020cc" stroke="#a3e635" stroke-width="1.6" filter="url(#brillo)"/><rect x="20" y="40" width="430" height="50" rx="14" fill="#a3e635" fill-opacity=".08"/><text x="38" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#e5e7eb" text-anchor="start">← actions: [{&quot;text&quot;: &quot;Calendar&quot;}, …]</text></g>
+<g class="v41"><rect x="20" y="40" width="430" height="50" rx="14" fill="#0b1020cc" stroke="#2dd4bf" stroke-width="1.6" filter="url(#brillo)"/><rect x="20" y="40" width="430" height="50" rx="14" fill="#2dd4bf" fill-opacity=".08"/><text x="38" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#e5e7eb" text-anchor="start">→ ui.tap {&quot;text&quot;: &quot;Calendar&quot;}</text></g>
+<g class="v42"><rect x="20" y="40" width="430" height="50" rx="14" fill="#0b1020cc" stroke="#a3e635" stroke-width="1.6" filter="url(#brillo)"/><rect x="20" y="40" width="430" height="50" rx="14" fill="#a3e635" fill-opacity=".08"/><text x="38" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#e5e7eb" text-anchor="start">← ok: true · artifact://…-ui-tap.png</text></g>
+<g class="v43"><rect x="20" y="40" width="430" height="50" rx="14" fill="#0b1020cc" stroke="#2dd4bf" stroke-width="1.6" filter="url(#brillo)"/><rect x="20" y="40" width="430" height="50" rx="14" fill="#2dd4bf" fill-opacity=".08"/><text x="38" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#e5e7eb" text-anchor="start">→ ui.tap {&quot;x&quot;: 540, &quot;y&quot;: 900}</text></g>
+<g class="v44"><rect x="20" y="40" width="430" height="50" rx="14" fill="#0b1020cc" stroke="#fb7185" stroke-width="1.6" filter="url(#brillo)"/><rect x="20" y="40" width="430" height="50" rx="14" fill="#fb7185" fill-opacity=".08"/><text x="38" y="71" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15.5" font-weight="600" fill="#fb7185" text-anchor="start">← INVALID_SELECTOR</text></g>
+<rect x="20" y="498" width="1160" height="86" rx="16" fill="#ffffff0a" stroke="#ffffff22" stroke-width="1.2"/>
+<g class="v45"><text x="44" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#60a5fa" text-anchor="start">1 · Observar</text><text x="44" y="563" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#e5e7eb" text-anchor="start">ui.get_tree lee la pantalla por ADB de solo lectura y la devuelve como selectores listos para usar.</text></g>
+<g class="v46"><text x="44" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#2dd4bf" text-anchor="start">2 · Actuar</text><text x="44" y="563" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#e5e7eb" text-anchor="start">El selector pasa contrato, guardias y bloqueo; Appium pulsa «Calendar» por semántica, sin coordenadas.</text></g>
+<g class="v47"><text x="44" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#2dd4bf" text-anchor="start">2 · Actuar</text><text x="44" y="563" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#e5e7eb" text-anchor="start">Mientras tanto, otra llamada recibe EMULATOR_BUSY al instante: el emulador tiene un solo dueño.</text></g>
+<g class="v48"><text x="44" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#2dd4bf" text-anchor="start">2 · Actuar</text><text x="44" y="563" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#e5e7eb" text-anchor="start">Queda una captura en artifacts/ como prueba, y la respuesta vuelve con su artifact_id.</text></g>
+<g class="v49"><text x="44" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#fb7185" text-anchor="start">3 · Rechazar</text><text x="44" y="563" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#e5e7eb" text-anchor="start">Unas coordenadas no son un selector: mueren en el contrato y nunca llegan al teléfono.</text></g>
+<rect x="880" y="514" width="90" height="26" rx="13" fill="none" stroke="#ffffff22"/>
+<rect x="880" y="514" width="90" height="26" rx="13" fill="#60a5fa" filter="url(#brillo)" class="v50"/>
+<text x="925" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="middle">Observar</text>
+<text x="925" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#0b1020" text-anchor="middle" class="v51">Observar</text>
+<rect x="978" y="514" width="90" height="26" rx="13" fill="none" stroke="#ffffff22"/>
+<rect x="978" y="514" width="90" height="26" rx="13" fill="#2dd4bf" filter="url(#brillo)" class="v52"/>
+<text x="1023" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="middle">Actuar</text>
+<text x="1023" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#0b1020" text-anchor="middle" class="v53">Actuar</text>
+<rect x="1076" y="514" width="90" height="26" rx="13" fill="none" stroke="#ffffff22"/>
+<rect x="1076" y="514" width="90" height="26" rx="13" fill="#fb7185" filter="url(#brillo)" class="v54"/>
+<text x="1121" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="600" fill="#94a3b8" text-anchor="middle">Rechazar</text>
+<text x="1121" y="532" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" font-weight="800" fill="#0b1020" text-anchor="middle" class="v55">Rechazar</text>
+</svg>
