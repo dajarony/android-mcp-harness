@@ -507,7 +507,8 @@ Un proyecto que esconde dónde no llega no es serio. Esto es lo que hay:
 ## Contribuir
 
 Las reglas, el entorno y las pruebas que debe pasar un cambio están en
-[`CONTRIBUTING.md`](CONTRIBUTING.md).
+[`CONTRIBUTING.md`](CONTRIBUTING.md), y el trato entre quienes participan, en
+[`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md).
 
 ## Licencia
 
