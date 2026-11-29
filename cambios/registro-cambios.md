@@ -4,6 +4,7 @@ Este archivo resume cambios técnicos relevantes del proyecto. Los detalles inte
 
 ## Sin publicar — 2026-11-28
 
+- El banco compara los módulos Python rastreados bajo `logica/` con el mapa `mapa-global/arquitectura.yaml` y falla si falta uno, si el mapa nombra uno que ya no existe o si lo declara dos veces.
 - Código de conducta `CODE_OF_CONDUCT.md`: qué se espera, qué no se acepta, cómo reportarlo en privado y sus consecuencias.
 - Guía `CONTRIBUTING.md`: contrato antes del código, oráculo intocable, banco y campaña, y las líneas que no se cruzan (coordenadas, shell, dispositivos físicos, acciones sin evidencia).
 - Plantillas de issues (fallo con llamada, respuesta y doctor; capacidad como promesa medible) y de PR con la lista de comprobación del contrato; los fallos de seguridad van a un aviso privado.
